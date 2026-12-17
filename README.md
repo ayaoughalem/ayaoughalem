@@ -10,7 +10,6 @@ I'm passionate about building practical AI solutions, developing predictive mode
 
 - 🔬 **MedSuperRes-Gen** — Deep learning for ×4 super-resolution of dermatological images.
 - ✈️ **ONDA Airport Services** — Web application for airport service management.
-- 📊 **Credit Quality** — Data analysis and predictive modeling.
 - ✈️ **FlightInsight** — Flight-related data analysis.
 
 ## 🛠️ Technical Skills
